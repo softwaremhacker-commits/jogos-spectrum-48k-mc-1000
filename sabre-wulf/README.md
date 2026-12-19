@@ -19,7 +19,7 @@ ROM foi usada ou baixada — regras recriadas a partir de descrições
 públicas, labirinto gerado na partida, sprites e sons próprios
 para o hardware do MC-1000.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Entrega local, sem publicação. Reaproveita o motor do Jetpac
 MC-1000: modo de jogo inicializado (página de variáveis

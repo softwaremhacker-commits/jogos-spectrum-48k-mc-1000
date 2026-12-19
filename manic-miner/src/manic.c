@@ -15,7 +15,7 @@
  * codigo, mapa, desenho ou som do original foi copiado e nenhuma
  * ROM foi usada: layouts, sprites e sons sao proprios, feitos a
  * partir dos nomes/temas publicos das cavernas.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Conjunto "Spectrum 48k - MC 1000". Motor no padrao do Jetpac
  * MC-1000: desenho incremental (apaga redesenhando os ladrilhos

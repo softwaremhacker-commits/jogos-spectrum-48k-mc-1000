@@ -10,7 +10,7 @@
  * Nenhum codigo, desenho, som ou layout de sala do original foi
  * copiado e nenhuma ROM foi usada: as 40 salas, os guardioes, os
  * itens e os sons sao proprios, feitos para o MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Conjunto "Spectrum 48k - MC 1000". *** REQUER ROM B + PL48
  * (48 KB de RAM): o binario passa de 16 KB e ocupa a RAM da

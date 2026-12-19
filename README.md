@@ -12,7 +12,7 @@ Modo de jogo do MC-1000; versão fiel em RG6/HGR 256×192 e versão
 colorida em CG6 128×192 onde a cor acrescenta. Fitas WAV/CAS e
 previews na Release.
 
-Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+Preparado por Marcelo Coelho Silva.
 
 ## Placar
 

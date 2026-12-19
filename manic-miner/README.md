@@ -18,7 +18,7 @@ descrições públicas, layouts das cavernas desenhados para esta
 conversão a partir dos nomes/temas públicos, sprites e sons
 próprios para o hardware do MC-1000.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Conjunto **Spectrum 48k - MC 1000** (clássicos de 48 KB exigindo
 ROM B + PL48). Entrega local, sem publicação. Motor no padrão do

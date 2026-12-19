@@ -8,7 +8,7 @@ original foi copiado, e nenhuma ROM foi usada — regras recriadas
 a partir de descrições públicas, com salas, guardiões, itens e
 sons próprios para o hardware do MC-1000.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Conjunto **Spectrum 48k - MC 1000**, entrega local, sem
 publicação.

@@ -9,7 +9,7 @@
  * dia/noite e limite de dias. Nenhum codigo, desenho, som ou dado
  * do original foi copiado e nenhuma ROM foi usada: salas, sprites
  * (tools/gen_data.py) e sons sao proprios, feitos para o MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * REQUISITO: ROM B + expansao PL48 (48 KB de RAM). O binario passa
  * de 16 KB e o buffer da sala estatica mora em $A000, na RAM da

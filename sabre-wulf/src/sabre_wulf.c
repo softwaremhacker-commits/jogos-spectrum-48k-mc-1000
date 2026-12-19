@@ -15,7 +15,7 @@
  * desenho, mapa ou som do original foi copiado e nenhuma ROM foi
  * usada ou baixada: labirinto, sprites e sons sao proprios,
  * gerados para o hardware do MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Conjunto "Spectrum 48k - MC 1000" (classicos de 48 KB do ZX
  * Spectrum convertidos exigindo ROM B + PL48). Motor reaproveitado

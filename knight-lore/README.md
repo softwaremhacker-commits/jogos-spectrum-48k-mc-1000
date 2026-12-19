@@ -8,7 +8,7 @@ usada — regras recriadas a partir de descrições públicas, com
 salas, sprites e sons próprios para o hardware do MC-1000
 (`tools/gen_data.py` gera a arte e as salas por primitivas).
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Conjunto **Spectrum 48k - MC 1000** (pedido de Marcelo em
 2026-12-18). Entrega local, sem publicação.
