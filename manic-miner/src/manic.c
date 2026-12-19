@@ -1582,7 +1582,7 @@ static void draw_title(void)
     draw_text_c(76, "ABRA A SAIDA ANTES DO AR ACABAR", COL_TEXT, 1);
     draw_text_c(160, "O/P LADOS - M PULA", COL_TEXT, 1);
     draw_text_c(170, "JOYSTICK: DIRECOES + FOGO PULA", COL_TEXT, 1);
-    draw_text_c(182, "DR MARCELO COELHO SILVA", COL_ACC, 1);
+    draw_text_c(182, "MARCELO COELHO SILVA", COL_ACC, 1);
 }
 
 static void wait_fire(int y, const char *prompt)

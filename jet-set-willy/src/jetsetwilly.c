@@ -1766,7 +1766,7 @@ static void draw_title(void)
                 COL_TEXT, 1);
     draw_text_c(166, "O/P ANDA - Q PULA - A CORDA", COL_TEXT, 1);
     draw_text_c(176, "REQUER ROM B + PL48 48K", COL_DAN, 1);
-    draw_text_c(185, "DR MARCELO COELHO SILVA", COL_ACC, 1);
+    draw_text_c(185, "MARCELO COELHO SILVA", COL_ACC, 1);
 }
 
 static void wait_fire(int y, const char *prompt, int music)

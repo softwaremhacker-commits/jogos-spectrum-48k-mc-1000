@@ -2128,7 +2128,7 @@ static void draw_title(void)
     ltext_c(120, "CAVERNA DO GUARDIAO", COL_TEXT, 1);
     ltext_c(130, "O/P/Q/A ANDA - M ESPADA", COL_TEXT, 1);
     ltext_c(140, "REQUER ROM B + PL48 48KB", COL_DAN, 1);
-    ltext_c(164, "DR MARCELO COELHO SILVA", COL_ACC, 1);
+    ltext_c(164, "MARCELO COELHO SILVA", COL_ACC, 1);
 }
 
 /* segunda pagina do titulo: legenda das flores e dos bichos */

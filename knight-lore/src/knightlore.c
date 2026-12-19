@@ -2103,7 +2103,7 @@ static void draw_title(void)
     draw_text_c(36, "MC-1000 - ROM B + PL48 48K", 1, 1);
     draw_text_c(46, "14 OBJETOS AO CALDEIRAO EM 40 DIAS", 1, 1);
     draw_text_c(56, "O/P/Q/A ANDA - M PULA", 1, 1);
-    draw_text_c(182, "DR MARCELO COELHO SILVA", 1, 1);
+    draw_text_c(182, "MARCELO COELHO SILVA", 1, 1);
 }
 
 static void wait_fire(int y, const char *prompt)
