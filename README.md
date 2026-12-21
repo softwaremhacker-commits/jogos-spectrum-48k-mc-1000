@@ -1,4 +1,4 @@
-# Spectrum 48k - MC 1000
+# Jogos Spectrum 48k - MC 1000
 
 > ⚠️ **REQUISITO OBRIGATÓRIO: ROM B + expansão PL48 (48 KB).**
 > Este conjunto é exclusivo para o CCE MC-1000 com a ROM B e a
