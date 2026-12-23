@@ -19,7 +19,7 @@ Preparado por Marcelo Coelho Silva.
 - Catálogo: 96 candidatos em 24 sequências (ver
   CATALOGO-SPECTRUM-48K.md no registro local do conjunto).
 - Convertidos: 4 de 96 — sequência 01.
-- Publicados: 0 (publicação na janela combinada).
+- Publicados: 4 (sequência 01, Release v1.0).
 
 ## Sequência 01
 
